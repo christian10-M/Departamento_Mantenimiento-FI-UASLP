@@ -2,7 +2,7 @@
 
 @php
     $esEdicion = isset($material) && $material->exists;
-    $titulo = $esEdicion ? 'Editar Material' : 'Nuevo Material';
+    $titulo = $esEdicion ? 'Editar Material' : 'Nuevo Material:';
     $subtitulo = $esEdicion
         ? 'Edita los detalles del material seleccionado'
         : 'Registra un nuevo material en el inventario';
@@ -94,7 +94,7 @@
                         {{-- Unidad --}}
                         <div class="mb-4">
                             <label for="id_unidad" class="form-label fw-bold text-primary">
-                                Unidad de medida: <span class="text-danger">**</span>
+                                Unidad de medida: <span class="text-danger">*</span>
                             </label>
 
                             <select name="id_unidad" id="id_unidad"
