@@ -94,7 +94,7 @@
                         {{-- Unidad --}}
                         <div class="mb-4">
                             <label for="id_unidad" class="form-label fw-bold text-primary">
-                                Unidad de medida: <span class="text-danger">*</span>
+                                Unidad de medida: <span class="text-danger">**</span>
                             </label>
 
                             <select name="id_unidad" id="id_unidad"
